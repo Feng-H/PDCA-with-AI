@@ -1,3 +1,5 @@
+
+
 # PDCA with AI — AI 驱动的 PDCA 工作流技能包
 
 <a href="https://www.npmjs.com/package/@feng-h/pdca-skill"><img src="https://img.shields.io/npm/v/@feng-h/pdca-skill" alt="npm version"></a>
@@ -54,7 +56,7 @@
 
 ```bash
 # 安装（选择 OpenClaw + Global）
-npx skills add Feng-H/PDCA-with-AI
+npx skills add Feng-H/PDCA-with-AI --agent skills
 
 # 提示选择时：
 # - Agent: 选择 OpenClaw
